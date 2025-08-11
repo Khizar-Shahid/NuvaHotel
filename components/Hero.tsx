@@ -12,7 +12,7 @@ export default function Hero() {
 
   const handleBookStay = () => {
     trackBooking('hero_section', 0)
-    openWhatsApp('03083338726', getBookingMessage())
+    openWhatsApp('03193581119', getBookingMessage())
   }
 
   const handleViewRooms = () => {
@@ -36,15 +36,15 @@ export default function Hero() {
       <div className="container mx-auto px-4 text-center">
         {/* Main Heading */}
         <h1 className="text-4xl md:text-6xl font-bold text-gray-900 mb-4">
-          Premium Guest Houses in
+          Premium Hotel in
           <br />
-          <span className="text-blue-600 text-5xl md:text-7xl">Skardu, Pakistan</span>
+          <span className="text-blue-600 text-5xl md:text-7xl">Islamabad, Pakistan</span>
         </h1>
         
         {/* Descriptive Paragraph */}
         <p className="text-lg md:text-xl text-gray-700 mb-8 max-w-3xl mx-auto">
           Experience luxury and comfort at our exceptional hotel. Perfect for business travelers, 
-          families, and tourists visiting Skardu.
+          families, and tourists visiting Islamabad.
         </p>
         
         {/* Call-to-Action Buttons */}

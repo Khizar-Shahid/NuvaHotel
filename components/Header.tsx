@@ -40,12 +40,12 @@ export default function Header() {
             <div className="flex items-center space-x-2">
                               <Phone className="w-4 h-4" />
                 <div>
-                  <div>03083338726</div>
+                  <div>03193581119</div>
                 </div>
             </div>
             <div className="flex items-center space-x-2">
               <Mail className="w-4 h-4" />
-              <span>shoaibhaider81@gmail.com</span>
+                             <span>nuvahotel.jm@gmail.com</span>
             </div>
           </div>
           <div className="hidden md:flex items-center space-x-4">
@@ -63,8 +63,8 @@ export default function Header() {
               <span className="text-white font-bold text-xl">D</span>
             </div>
             <div>
-              <h1 className="text-xl font-bold text-gray-900">Decent Luxury Hotel</h1>
-              <p className="text-sm text-gray-600">Premium Accommodation</p>
+                      <h1 className="text-xl font-bold text-gray-900">Nuva Hotel</h1>
+        <p className="text-sm text-gray-600">Luxury Accommodation</p>
             </div>
           </div>
 

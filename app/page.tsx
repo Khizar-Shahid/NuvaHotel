@@ -103,7 +103,7 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
-              Why Choose Decent Luxury Hotel?
+              Why Choose Nuva Hotel?
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               Experience luxury and comfort with our premium accommodation in the heart of Skardu.
@@ -196,10 +196,10 @@ export default function Home() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <h2 className="text-3xl md:text-4xl font-bold mb-6">
-                About Decent Luxury Hotel
+                About Nuva Hotel
               </h2>
               <p className="text-lg text-gray-300 mb-6">
-                Located on ShangriLa Road, Murtazabad, Skardu, Decent Luxury Hotel offers 
+                Located on ShangriLa Road, Murtazabad, Skardu, Nuva Hotel offers 
                 premium accommodation with 8 well-appointed rooms. Our hotel is designed to provide 
                 comfort and convenience for both business and leisure travelers.
               </p>
@@ -232,7 +232,7 @@ export default function Home() {
             <div className="relative h-96 rounded-lg overflow-hidden">
               <img
                 src="/Scardu5.jpg"
-                alt="Decent Luxury Hotel in Skardu"
+                alt="Nuva Hotel in Skardu"
                 className="w-full h-full object-cover"
               />
             </div>
@@ -258,16 +258,16 @@ export default function Home() {
                 <Phone className="w-8 h-8 text-primary-600" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Phone</h3>
-              <p className="text-gray-600">
-                <div>03083338726</div>
-              </p>
+                             <p className="text-gray-600">
+                 <div>03193581119</div>
+               </p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Mail className="w-8 h-8 text-primary-600" />
               </div>
               <h3 className="text-xl font-semibold text-gray-900 mb-2">Email</h3>
-              <p className="text-gray-600">shoaibhaider81@gmail.com</p>
+                             <p className="text-gray-600">nuvahotel.jm@gmail.com</p>
             </div>
             <div className="text-center">
               <div className="w-16 h-16 bg-primary-100 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -288,7 +288,7 @@ export default function Home() {
               Book Your Stay
             </h2>
             <p className="text-lg max-w-2xl mx-auto">
-              Reserve your room at Decent Luxury Hotel for an unforgettable experience in Skardu.
+              Reserve your room at Nuva Hotel for an unforgettable experience in Skardu.
             </p>
           </div>
           
@@ -298,7 +298,7 @@ export default function Home() {
                 Ready to book your stay? Contact us directly on WhatsApp for instant booking assistance.
               </p>
               <button 
-                onClick={() => openWhatsApp('03083338726', getBookingMessage())}
+                                 onClick={() => openWhatsApp('03193581119', getBookingMessage())}
                 className="w-full bg-primary-600 text-white py-4 px-8 rounded-lg hover:bg-primary-700 transition-colors font-medium text-lg"
               >
                 Book Now on WhatsApp

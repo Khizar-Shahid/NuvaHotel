@@ -14,8 +14,8 @@ export default function Footer() {
                 <span className="text-white font-bold text-xl">D</span>
               </div>
               <div>
-                <h3 className="text-xl font-bold">Decent Luxury Hotel</h3>
-                <p className="text-gray-400">Premium Accommodation</p>
+                        <h3 className="text-xl font-bold">Nuva Hotel</h3>
+        <p className="text-gray-400">Luxury Accommodation</p>
               </div>
             </div>
             <p className="text-gray-300 mb-4">
@@ -140,12 +140,12 @@ export default function Footer() {
               <div className="flex items-center space-x-3">
                 <Phone className="w-5 h-5 text-primary-400" />
                 <div className="text-gray-300">
-                  <div>03083338726</div>
+                  <div>03193581119</div>
                 </div>
               </div>
               <div className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-primary-400" />
-                <span className="text-gray-300">shoaibhaider81@gmail.com</span>
+                                 <span className="text-gray-300">nuvahotel.jm@gmail.com</span>
               </div>
               <div className="flex items-start space-x-3">
                 <MapPin className="w-5 h-5 text-primary-400 mt-1" />
@@ -163,7 +163,7 @@ export default function Footer() {
         {/* Bottom bar */}
         <div className="border-t border-gray-800 mt-8 pt-8 text-center">
           <p className="text-gray-400">
-            © 2024 Decent Luxury Hotel. All rights reserved.
+            © 2024 Nuva Hotel. All rights reserved.
           </p>
         </div>
       </div>

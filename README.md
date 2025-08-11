@@ -1,6 +1,6 @@
-# Decent Luxury Hotel Skardu - React Website
+# Nuva Hotel Skardu - React Website
 
-A modern, responsive website for Decent Luxury Hotel, a premium accommodation business in Skardu, Pakistan. Built with Next.js, TypeScript, and Tailwind CSS.
+A modern, responsive website for Nuva Hotel, a luxury accommodation business in Skardu, Pakistan. Built with Next.js, TypeScript, and Tailwind CSS.
 
 ## Features
 
@@ -13,11 +13,11 @@ A modern, responsive website for Decent Luxury Hotel, a premium accommodation bu
 
 ## Hotel Information
 
-- **Name**: Decent Luxury Hotel
+- **Name**: Nuva Hotel
 - **Location**: ShangriLa Road, Murtazabad, Skardu, Pakistan
 - **Owner**: Shoaib Haider
-- **Contact**: 03083338726
-- **Email**: shoaibhaider81@gmail.com
+- **Contact**: 03193581119
+- **Email**: nuvahotel.jm@gmail.com
 - **Rooms**: 8 total rooms (3 Master Single + 5 Master Double)
 - **Check-in**: 12 PM (Flexible)
 - **Check-out**: 12 PM (Fixed)
@@ -172,8 +172,8 @@ Create a `.env.local` file for environment variables:
 
 ```env
 NEXT_PUBLIC_SITE_URL=https://your-domain.com
-NEXT_PUBLIC_CONTACT_EMAIL=shoaibhaider81@gmail.com
-NEXT_PUBLIC_CONTACT_PHONE=03083338726
+NEXT_PUBLIC_CONTACT_EMAIL=nuvahotel.jm@gmail.com
+NEXT_PUBLIC_CONTACT_PHONE=03193581119
 ```
 
 ## Contributing
@@ -192,10 +192,10 @@ This project is licensed under the MIT License.
 
 For support or questions, please contact:
 - **Owner**: Shoaib Haider
-- **Email**: shoaibhaider81@gmail.com
-- **Phone**: 03083338726
+- **Email**: nuvahotel.jm@gmail.com
+- **Phone**: 03193581119
 - **Address**: ShangriLa Road, Murtazabad, Skardu, Pakistan
 
 ---
 
-Built with ❤️ for Decent Luxury Hotel Skardu 
+Built with ❤️ for Nuva Hotel Skardu 
